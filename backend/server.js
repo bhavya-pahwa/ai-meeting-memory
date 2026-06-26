@@ -10,17 +10,17 @@ async function startServer() {
   try {
     // Connect to MongoDB
     await connectDB();
-    logger.info('✅ MongoDB connected');
+    logger.info('MongoDB connected');
 
     // Initialize ChromaDB
     await initChroma();
-    logger.info('✅ ChromaDB initialized');
+    logger.info('ChromaDB initialized');
 
     app.listen(PORT, () => {
-      logger.info(`🚀 Server running on port ${PORT} in ${process.env.NODE_ENV} mode`);
+      logger.info(` Server running on port ${PORT} in ${process.env.NODE_ENV} mode`);
     });
   } catch (error) {
-    logger.error('❌ Server startup failed:', error);
+    logger.error(' Server startup failed:', error);
     process.exit(1);
   }
 }
